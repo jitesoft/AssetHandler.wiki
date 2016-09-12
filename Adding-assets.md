@@ -1,0 +1,1 @@
+Currently assets are added through the `AssetHandler::add` method.
