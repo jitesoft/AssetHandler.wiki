@@ -15,7 +15,7 @@ $pattern = '<script src="{{URL}}" type="application/javascript">var path = "{{PA
 // Container base path in example is "/public/assets", base url is "/assets".
 AssetHandler::add('test', 'js/lib/script.js', 'scripts');
 
-$out = AssetHandler::print('test', 'scripts');
+$out = AssetHandler::print('test', 'scripts', $pattern);
 
 echo $out;
 
