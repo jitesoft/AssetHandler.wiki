@@ -31,4 +31,4 @@ public function printAll(string $container = "any") : string;
 
 ### Data returned.
 Both `print` and `printAll` will return HTML tags (or whatever is defined as either `custom` or the value set in settings file as `print_pattern`) ready to be printed to output.  
-See [`printPattern`](print_pattern) for further description of how the print pattern is formatted.
+See [`printPattern`](print-pattern) for further description of how the print pattern is formatted.
