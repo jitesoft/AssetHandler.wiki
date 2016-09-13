@@ -10,4 +10,14 @@ The first thought was to make the project as minimal as possible and make it as 
   
 #### Table of contents.
 
-1) [Home]()
++ [Home]()
++ Containers
+  - [[Add and Remove containers from code|Adding-and-removing-containers-from-code]]
+  - [[Change path or Url in code|Change-base-path-or-url-in-code]]
++ Assets
+  - [[Adding assets|Adding-assets]]
+  - [[Print assets|Print-assets]]
+  - [[Remove assets|Removing-assets]]
+  - [[Versioning of assets|Versioning-of-assets]]
++ Misc
+  - [[Print pattern|print-pattern]]
